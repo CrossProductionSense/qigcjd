@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.vercel/*
+!.vercel/project.json
+.env*
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache
